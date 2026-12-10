@@ -1,4 +1,4 @@
-[![Animated illustration](https://raw.githubusercontent.com/longsizhuo/longsizhuo/main/assets/smoking0man3_with_background.gif)](https://github.com/yihang-coder)
+[![Animated illustration](./profile-banner.gif)](https://github.com/yihang-coder)
 
 <sub>Illustration by [ythu](https://twitter.com/1015yzhu), via [longsizhuo](https://github.com/longsizhuo). Copyright belongs to the creator.</sub>
 
