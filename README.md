@@ -7,7 +7,7 @@
 - 🎮 I recreated the [League of Legends website](https://github.com/yihang-coder/lol) with JavaScript
 - 📘 I keep my [daily JavaScript practice](https://github.com/yihang-coder/My-Daily-Practice-JS) on GitHub
 
-## Sponsors
+## Contributions
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yihang-coder/yihang-coder/output/github-contribution-grid-snake-dark.svg" />
