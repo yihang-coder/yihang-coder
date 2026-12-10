@@ -1,11 +1,11 @@
-[![Animated illustration](./profile-banner.gif)](https://github.com/yihang-coder)
+# 你好，我是 YiHang 👋
 
-<sub>Illustration by [ythu](https://twitter.com/1015yzhu), via [longsizhuo](https://github.com/longsizhuo). Copyright belongs to the creator.</sub>
+我正在学习前端开发，喜欢用 JavaScript 把想法做成实际项目。这里记录了我的作品和日常练习。
 
-- 🌱 I'm learning JavaScript and modern frontend development
-- 🔭 I'm building [histbook](https://github.com/yihang-coder/histbook), a campus forum and errand service
-- 🎮 I recreated the [League of Legends website](https://github.com/yihang-coder/lol) with JavaScript
-- 📘 I keep my [daily JavaScript practice](https://github.com/yihang-coder/My-Daily-Practice-JS) on GitHub
+- 🌱 持续学习 JavaScript 和现代前端开发
+- 🔭 正在做 [histbook](https://github.com/yihang-coder/histbook)：校园论坛与跑腿服务小程序
+- 🎮 用 JavaScript [复刻英雄联盟官网](https://github.com/yihang-coder/lol)
+- 📘 在 [My-Daily-Practice-JS](https://github.com/yihang-coder/My-Daily-Practice-JS) 记录日常练习
 
 ## Contributions
 
