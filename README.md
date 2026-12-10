@@ -1,6 +1,13 @@
-# 你好，我是 YiHang 👋
+<p align="center">
+  <samp>
+    <a href="https://github.com/yihang-coder">主页</a> ·
+    <a href="https://yihang-coder.github.io/">博客</a> ·
+    <a href="https://github.com/yihang-coder?tab=repositories">项目</a> ·
+    <a href="https://github.com/yihang-coder/My-Daily-Practice-JS">练习</a>
+  </samp>
+</p>
 
-我正在学习前端开发，喜欢用 JavaScript 把想法做成实际项目。这里记录了我的作品和日常练习。
+<p align="center">你好，我是 YiHang。正在学习前端开发，喜欢用 JavaScript 把想法做成实际项目。</p>
 
 - 🌱 持续学习 JavaScript 和现代前端开发
 - 🔭 正在做 [histbook](https://github.com/yihang-coder/histbook)：校园论坛与跑腿服务小程序
